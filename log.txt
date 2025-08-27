@@ -1,0 +1,5 @@
+2025-08-27 11:09:17 debug test logger D:\c++\xlog\xlog_main.cpp:10
+2025-08-27 11:09:17 debug test LogFac debug D:\c++\xlog\xlog_main.cpp:11
+2025-08-27 11:09:17 info test LogFac info D:\c++\xlog\xlog_main.cpp:12
+2025-08-27 11:09:17 error test LogFac error D:\c++\xlog\xlog_main.cpp:13
+2025-08-27 11:09:17 fatal test LogFac fatal D:\c++\xlog\xlog_main.cpp:14
